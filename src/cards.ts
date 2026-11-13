@@ -9,7 +9,7 @@ function makeCard(country: Country) {
   const elPopulation = document.createElement("p");
 
   elCountryName.textContent = country.names.common;
-  elFlagImg.src = country.flag.url_svg;
+  elFlagImg.src = country.flag.url_svg || "/noFlag.png";
   elFlagImg.alt = "Flag of " + country.names.common;
   elCity.textContent =
     "Capital: " +
@@ -19,7 +19,7 @@ function makeCard(country: Country) {
     "Population: " + country.population.toLocaleString();
 
   elArticle.appendChild(elCountryName);
-  if (country.flag.url_svg) elArticle.appendChild(elFlagImg);
+  elArticle.appendChild(elFlagImg);
 
   elArticle.appendChild(elCity);
   elArticle.appendChild(elRegion);
