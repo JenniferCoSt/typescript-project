@@ -27,3 +27,12 @@ function makeCard(country: Country) {
 
   return elArticle;
 }
+
+export function handleCards(countries: Country[]) {
+  const secCards = document.querySelector(".cards-section");
+  if (!secCards) return;
+
+  countries.forEach((country) => {
+    secCards.appendChild(makeCard(country));
+  });
+}
