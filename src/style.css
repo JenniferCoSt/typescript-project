@@ -6,6 +6,10 @@ body {
     margin: 0;
 }
 
+header {
+    text-align: center;
+}
+
 .cards-section {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
